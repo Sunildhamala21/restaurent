@@ -1,0 +1,17 @@
+User-agent: *
+Disallow:
+Disallow: /cgi-bin/
+Disallow: /tmp/
+Disallow: /resources/views/admin/
+Disallow: /resources/views/front/trips/departure-booking/
+Disallow: /resources/views/front/trips/booking
+Disallow: /resources/views/front/trips/customize
+Disallow: /resources/views/front/print/
+Disallow: /app/
+Disallow: /vendor/
+Disallow: /config/
+Disallow: /database/
+
+Allow: /
+Host: https://www.exploreholidaynepal.com
+Sitemap: https://www.exploreholidaynepal.com/sitemap.xml
